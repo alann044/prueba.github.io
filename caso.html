@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caso</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@100;200;300;400;500;600;700;800;900&family=Expletus+Sans:ital,wght@0,500;1,500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="header">
+        <a href="index.html">
+            <img class="responsive logo_nav" src="imagenes/Logo.svg" alt="">
+        </a>
+        <nav class="nav" id="nav">
+            <button class="cerrar-menu"><img src="imagenes/tachitaa.png" alt=""></i></button>
+            <a href="index.html">
+                <img class="logo_nav" src="imagenes/Logo.svg" alt="">
+            </a>
+            <ul class="nav-list">
+                <li><a href="prevencion.html">PREVENCIÓN</a></li>
+                <li><a href="caso.html">CASO CONFLICTO</a></li>
+                <li><a href="consecuencias.html">CONSECUENCIAS</a></li>
+                <li><a href="ayuda.html">AYUDA</a></li>
+            </ul>
+        </nav>
+        <button class="abrir-menu"><img src="imagenes/menu.svg" alt=""></i></button>
+    </div>
+
+    <script src="script1.js"></script>
+    <header class="header_caso">
+        
+        <h2>Cómo reaccionar en caso de conflicto</h2>
+    </header>
+    <main style="display: block;">
+        <div class="texto_seccion">
+            <p>Aunque lo volvamos a mencionar, jamás serán suficientes veces para remarcar que una vez que se envía un contenido, se pierde el control sobre ello, y no se sabe dónde puede acabar, y en este caso, puede ser muy riesgoso. Y el riesgo no solo está solo en mandar este material, también puede suceder que el dispositivo sea robado, hackeado, etc.</p><br>
+            <p>No hay que olvidar que, en uno de cada cinco casos, la persona responsable del sexting es la pareja o expareja. Por lo tanto, la mejor forma de prevenir la difusión y asegurar nuestra seguridad sería preferentemente no hacerse este tipo de fotos.</p><br>
+            <p>Sin embargo, de no poder evitarse y encontrarse en esta situación de ser víctima de sexting hay algunas acciones que deben tomarse: </p>
+        </div>
+
+        <details>
+            <summary id="summary1" onclick="toogle_summary('summary1')">¿Qué hacer si alguién te pide contenido?</summary>
+            <div class="summary_texto">
+                <ul>
+                    <li><b>No caigas en provocaciones.</b> Recuerda los riesgos que pueden suceder y por lo mismo es mejor no participar en el sexting.</li>
+                    <li><b>Declina tranquilamente.</b> Hazle saber a la otra persona tu opinión en el tema y dile que no participaras en el acto.</li>
+                    <li><b>Bloquea a traves de las redes sociales.</b> Si al otra personas insiste y actua de manera hostil, bloquealo y evita el contacto con esa persona.</li>
+                    <li><b>Borra contenido sexual que te envien.</b> En caso de recibir una fotografía o vídeo de otra persona hay que eliminarlo y nunca compartir o reenviar. Y denúncialo, el silencio te hace cómplice.</li>
+                </ul>
+            </div>
+        </details>
+        <details>
+            <summary id="summary2" onclick="toogle_summary('summary2')">¿Qué hacer si han filtrado tu contenido?</summary>
+            <div class="summary_texto">
+                <ul>
+                    <li><b>Si eres menor.</b> Avisa inmediatamente a sus padres o tutores, es importante no temer pedir ayuda. </li>
+                    <li><b>Contacta a los difusores.</b> Aun que suene dificil es de mucha ayuda contactar a los difusores y quienes recibieron el contenido para evitar que lo sigan mandando y que lo borren ellos mismos.</li>
+                    <li><b>Reporta el contenido en los medios.</b> Para eliminar el material en redes sociales (facebook, instagram, etc.) es necesario solicitar que eliminen dicho contenido .</li>
+                    <li><b>Denuncia.</b> A la oficina especializada en ciberdelitos de tu país o cualquier unidad judicial y si es necesario, lleva tu denuncia también a un juzgado o comisaria de forma presencial. Recuerda aportar toda la documentación.</li>
+                    <li><b>Pide ayuda.</b> Es una situación difícil pero lo más importante es actuar de manera firme y recordar que no es tu culpa y si tienes problemas en recuperar y reestablecer tu vida, pide ayuda para poder aceptar nuestras dificultades y salir de ellas poniendo nuestro empeño.</li>
+                </ul>
+            </div>
+        </details>
+        <script>
+            function toogle_summary(summaryId){
+                var summary = document.getElementById(summaryId);
+                summary.classList.toggle("summary_texto2");
+            }
+        </script> 
+        <img class="caso_foto1" src="imagenes/caso_foto1.jpg">
+    </main>
+    <footer>
+        <div class="linea"></div>
+        <a href="https://www.facebook.com/people/Los-4-de-Ju%C3%A1rez/61557163967074/" target="_blank" class="redes">
+            <img src="imagenes/Facebook.svg">
+        </a>
+        <a href="https://www.instagram.com/los04dejuarez/" target="_blank" class="redes">
+            <img src="imagenes/Instagram.svg">
+        </a>
+        <a href="https://www.youtube.com/channel/UCdyxs9iJA-dCgOVovelt7SA" target="_blank" class="redes">
+            <img src="imagenes/Youtube.svg">
+        </a>
+        <a href="https://www.tiktok.com/@los4dejuarez?_t=8krleqL6uSz&_r=1" target="_blank" class="redes">
+            <img src="imagenes/Tiktok.svg">
+        </a>
+        <div class="linea"></div>
+        <div id="footer2">
+            <div id="logo">
+                <a href="index.html">
+                    <img src="imagenes/Logo.svg" alt="">
+                </a>
+            </div>
+            <div id="equipototal">
+                <div class="equipo" style="text-align: left;">
+                    <p>Ana Guerra</p>
+                    <p>Alan Esquivel</p>
+                </div>
+                <div class="equipo" style="text-align: right;">
+                    <p>Olimpia Navarro</p>
+                    <p>Ivette Orihuela</p>
+                </div>
+            </div>
+            <p>Los4DeJuárez, 2024 ©</p>
+        </div>
+    </footer>
+    <a href="#"><img src="imagenes/flecha-hacia-arriba.png" id="botonArriba" alt=""></a>
+</body>
+
+</html>

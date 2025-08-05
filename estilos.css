@@ -1,0 +1,780 @@
+*{
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+.header
+{
+    width: 100%;
+    height: 100px;
+    background-color: #211331;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    z-index: 3;
+}
+.nav
+{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    order: 2;
+}
+.nav a
+{
+    width: 30%;
+    text-align: center;
+}
+.logo_nav
+{
+    width: 30%;
+}
+.responsive
+{
+    display: none;
+}
+.nav-list
+{
+    width: 70%;
+    display: flex;
+    list-style-type: none;
+}
+.nav-list li a
+{
+    text-decoration: none;
+    color: white;
+    font-family: "Expletus Sans", sans-serif;
+    padding: 20px;
+    font-size: 14px;
+}
+.nav-list li a:hover
+{
+    color: #bd9ae2;
+    transition: 0.5s;
+}
+.abrir-menu, .cerrar-menu
+{
+   display: none; 
+}
+header
+{
+    width: 100%;
+    height: 600px;
+    background-image: linear-gradient( 
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)), 
+        url(imagenes/fondo_inicio.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-family: "Expletus Sans", sans-serif;
+    color: white;
+    font-size: 50px;
+    background-attachment: fixed;
+    justify-content: center;
+    flex-direction: column;
+}
+.header_prevencion
+{
+    background-image: linear-gradient( 
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)), 
+        url(imagenes/fondo_prevencion.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.header_consecuencias
+{
+    background-image: linear-gradient( 
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)), 
+        url(imagenes/fondo_consecuencias.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.header_caso
+{
+    background-image: linear-gradient( 
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)), 
+        url(imagenes/fondo_caso.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 60px;
+}
+.header_ayuda
+{
+    background-image: linear-gradient( 
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)), 
+        url(imagenes/fondo_ayuda.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+main
+{
+    width: 100%;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+}
+.primera
+{
+    width: 100%;
+    height: auto;
+    background-color: white;
+    text-align: center;
+}
+.primera img
+{
+    width: 20%;
+    box-shadow: 10px 10px 10px rgb(105, 105, 105);
+    margin-bottom: 50px;
+}
+.titulo_seccion
+{
+    width: 100%;
+    height: 50px;
+    font-size: 25px;
+    text-align: center;
+    font-family: "Expletus Sans", sans-serif;
+    margin-top: 30px;
+}
+.segunda_parte
+{
+    color: white;
+    margin-bottom: 30px;
+}
+.texto_seccion
+{
+    width: 70%;
+    height: auto;
+    font-size: 20px;
+    text-align: center;
+    padding: 40px;
+    font-family: "Encode Sans Expanded", sans-serif;
+    text-align: center;
+    text-align: start;
+    line-height: 35px;
+}
+
+.mitades
+{
+    width: 100%;
+    height: 500px;
+    background-color: white;
+    display: flex;
+}
+.primera_mitad
+{
+    width: 50%;
+    height: auto;
+    background-color: #4f4753;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    font-size: 20px;
+    color: white;
+    font-family: "Encode Sans Expanded", sans-serif;
+    line-height: 30px;
+}
+.segunda_mitad
+{
+    width: 50%;
+    height: auto;
+    background-color: #4f4753;
+    position: relative;
+}
+video
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.capa
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(29, 29, 29);
+    opacity: 0.5;
+    mix-blend-mode: overlay;
+}
+.segunda
+{
+    width: 100%;
+    height: 500px;
+    background-color: #6e7f8f;
+}
+.contenedor_enlaces
+{
+    width: 100%;
+    height: 420px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.enlaces{
+    width: 260px;
+    height: 250px;
+    text-align: center;
+    background-color: aliceblue;
+    font-family: "Expletus Sans", sans-serif;
+    border-radius: 10px;
+}
+.enlaces a
+{
+    text-decoration: none;
+    color: black;
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.enlaces a:hover
+{
+    transition: 0.5s;
+    background-color: #3d4c5a;
+    color: white;
+    border-radius: 10px;
+}
+#botonArriba
+{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+}
+
+/*FOOTER*/
+
+footer{
+    width: 100%;    
+    height: auto;
+    background-color: #211331;
+    display: flex;
+    gap: 5%;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 1%;
+}
+
+#footer2{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 2%;
+    text-align: center;   
+    padding: 20px;
+}
+#equipototal{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.equipo{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+.redes{
+    width: 10%;
+    height: 50px;
+    margin-top: 1.5%;
+    text-align: center;
+}
+.redes img
+{
+    width: 50px;
+    height: 50px;
+}
+footer a:hover
+{
+    filter: opacity(30%);
+    transition: 0.5s;
+}
+#logo{
+    width: 50%;
+    height: auto;
+}
+
+.linea{
+    height: 3px;
+    width: 10%;
+    margin-top: 3.5%;
+    background-color: #ffffff;
+}
+/*TIPOGRAFIAS*/
+footer p{
+    line-height: 150%;
+    color: #ffffff;
+    font-size: 16px;
+    font-family: "Expletus Sans", sans-serif;
+}
+/*PREVENCION*/
+.cuadro_texto{
+    width: 100%;
+    height: auto;
+    background-color: #ffd3d3;
+
+}
+.lista_seccion
+{
+    width: 80%;
+    height: auto;
+    font-size: 20px;
+    padding: 40px;
+    font-family: "Encode Sans Expanded", sans-serif;
+    line-height: 40px;
+}
+.half{
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+.primer_half{
+    width: 100%;
+    height: auto;
+}
+.segundo_half{
+    width: 30%;
+    height: auto;
+    margin-bottom: 3%;
+    box-shadow: 16px 16px 16px rgb(105, 105, 105);
+}
+/*CASO*/
+main details summary{
+    width: 92%;
+    height: 50px;
+    font-size: 25px;
+    text-align: left;
+    margin-left: 3%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    font-family: "Expletus Sans", sans-serif;
+}
+summary:hover{
+    cursor: pointer;
+    color: #17417b;
+}
+
+details{
+    width: 64%;
+    border-top: 3px solid #17417b;
+    border-bottom: 3px solid #17417b;
+    border-right: 5px solid #17417b;
+    border-left: 5px solid #17417b;;
+    margin-bottom: 3%;
+}
+.summary_texto{
+    width: 92%;
+    height: auto;
+    font-size: 20px;
+    margin-left: 4%;
+    margin-bottom: 2%;
+    line-height: 160%;
+    font-family: "Encode Sans Expanded", sans-serif;
+}
+.summary_texto2{
+    font-size: 25px;
+    text-align: left;
+    margin-left: 3%;
+    font-family: "Expletus Sans", sans-serif;
+    margin-top: 30px;
+    color: #17417b;
+}
+.caso_foto1{
+    width: 50%;
+    height: auto;
+    display: block;
+    margin-bottom: 3%;
+    box-shadow: 10px 10px 10px rgb(105, 105, 105);
+    transition: 0.5s;
+}
+/*AYUDA*/
+.ayuda_seccion{
+    width: 65%;
+    height: auto;
+    background-color: #a6a0cb;
+}
+.ayuda_seccion .texto_seccion
+{
+    width: 100%;
+}
+/*CONSECUENCIAS*/
+.contenedor_tarjetas
+{
+    width: 90%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+    padding: 30px;
+}
+.tarjeta
+{
+    position: relative;
+    width: 30%;
+    height: 300px;
+    margin-top: 35px;
+}
+.tarjeta .cara
+{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .5s;
+}
+.tarjeta .frontal
+{
+    transform: perspective(600px) rotateY(0deg);
+    box-shadow: 0 5px 10px black;
+}
+.tarjeta .frontal img
+{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    
+}
+.tarjeta .frontal h2
+{
+    position: absolute;
+    width: 100%;
+    font-size: 100%;
+    line-height: 35px;
+    color: white;
+    background-color: rgba(0, 0, 0, .7);
+    text-align: center;
+    font-family: "Expletus Sans", sans-serif;
+}
+.tarjeta .frontal h3
+{
+    color: black;
+    font-family: "Expletus Sans", sans-serif;
+    line-height: 35px;
+    margin-right: 10px;
+    text-align: right;
+    text-decoration: underline;
+    font-size: 12px;
+}
+.tarjeta .trasera
+{
+    transform: perspective(600px) rotateY(180deg);
+    background-color: #4f4753;
+    padding: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    text-align: center;
+}
+.tarjeta .trasera h2
+{
+    font-size: 20px;
+    margin-top: 20px;
+    font-family: "Expletus Sans", sans-serif;
+}
+.tarjeta .trasera p
+{
+    font-family: "Encode Sans Expanded", sans-serif;
+    font-size: 1rem;
+}
+.tarjeta:hover .frontal
+{
+    transform: perspective(600px) rotateY(180deg);
+}
+.tarjeta:hover .trasera
+{
+    transform: perspective(600px) rotateY(360deg);
+}
+.textoindicador
+{
+    display: none;
+}
+@media screen and (max-width: 1024px)
+{
+    .enlaces{
+        width: 200px;
+        height: 200px;
+    }
+    .contenedor_enlaces
+    {
+     
+        height: 390px;
+        margin-bottom: 0px;
+    }
+    .nav-list li a
+    {
+        font-size: 14px;
+    }
+    .primera img
+    {
+        width: 30%;
+    }
+}
+@media screen and (max-width: 720px) 
+{
+    header h1
+    {
+        font-size: 60px;
+    }
+    header h2
+    {
+        font-size: 40px;
+    }
+    .logo_nav
+    {
+        width: 50%;
+    }
+    .nav-list
+    {
+        width: 90%;
+        font-size: 90%;
+    }
+    .nav-list li a
+    {
+        padding: 20px;
+        font-size: 11px;
+    }
+    .segunda
+    {
+        height: auto;
+    }
+    .contenedor_enlaces
+    {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .enlaces
+    {
+        width: 40%;
+        height: 40%;
+        margin-bottom: 10px;
+    }
+    .primera img
+    {
+        width: 30%;
+    }
+    .texto_seccion
+    {
+        width: 90%;
+    }
+    .lista_seccion
+    {
+        width: 90%;
+    }
+    main details summary
+    {
+        height: 60px;
+    }
+    .ayuda_seccion
+    {
+        width: 80%;
+    }
+    /*CONSECUENCIAS*/
+    .tarjeta
+    {
+        width: 80%;
+    }
+    .tarjeta .trasera p
+    {
+        font-size: 100%;
+    }
+    .contenedor_tarjetas
+    {
+        width: 100%;
+    }
+    .textoindicador
+    {
+        display: block;
+    }
+}
+@media screen and (max-width: 480px)
+{
+    .nav .logo_nav
+    {
+        display: none;
+    }
+    header h1
+    {
+        font-size: 50px;
+    }
+    header h2
+    {
+        font-size: 40px;
+    }
+    .header
+    {
+        position: static;
+        padding: 0px;
+    }
+    .responsive
+    {
+        display: block;
+    }
+    .abrir-menu, .cerrar-menu
+    {
+        display: block;
+        border: 0;
+        font-size: 25px;
+    }
+    .cerrar-menu
+    {
+        text-align: right;
+    }
+    .cerrar-menu img
+    {
+        width: 15%;
+    }
+    .abrir-menu
+    {
+        text-align: right;
+        width: 30%;
+    }
+    .abrir-menu img
+    {
+        width: 20%;
+        height: 50px;
+    }
+    button
+    {
+        background-color: rgba(0, 0, 0, 0);
+    }
+    button img
+    {
+        width: 10%;      
+    }
+    .logo_nav
+    {
+        text-align: left;
+    }
+    .header a
+    {
+        width: 30%;
+    }
+    .nav
+    {
+        opacity: 0;
+        visibility: hidden;
+        width: 50%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgb(54, 54, 54);
+        padding: 2rem;
+        box-shadow: 0 0 0 100vmax rgba(0, 0, 0, .5);
+        z-index: 3;
+        transition: all 0.2s ease-in-out;
+    }
+    .nav-list li
+    {
+        margin-bottom: 30px;
+    }
+    .nav-list li a
+    {
+        padding: 0px;
+        font-size: 12px;
+    }
+    .nav.visible
+    {
+        opacity: 1;
+        visibility: visible;
+    }
+    .nav-list
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+    .contenedor_enlaces
+    {
+        height: auto;
+    }
+    .enlaces
+    {
+        width: 90%;
+    }
+    .mitades
+    {
+        flex-direction: column;
+    }
+    .primera_mitad
+    {
+        width: 100%;
+        height: 500px;
+    }
+    .segunda_mitad
+    {
+        width: 100%;
+        height: 500px;
+    }
+    .redes img
+    {
+        width: 35px;
+        height: 35px;
+    }
+    .primera img
+    {
+        width: 50%;   
+    }
+    /*CASO*/
+    main details summary
+    {
+        font-size: 21px;
+    }
+    /*CONSECUENCIAS*/
+    .titulo_seccion
+    {
+        height: auto;
+    }
+    .tarjeta
+    {
+        width: 100%;
+    }
+    .texto_seccion
+    {
+        width: 100%;
+    }
+    .lista_seccion
+    {
+        width: 100%;
+    }
+    details
+    {
+        width: 84%;
+    }
+    .caso_foto1{
+        width: 84%;
+    }
+    .ayuda_seccion{
+        width: 85%;
+    }
+}
